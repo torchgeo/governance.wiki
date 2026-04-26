@@ -3,7 +3,7 @@
 - [ ] TSC votes on PR to approve
 - [ ] PR merged when 3/4 supermajority is achieved
 - [ ] Update number of required approvals to achieve 3/4 supermajority
-- [ ] Add to https://github.com/torchgeo
+- [ ] Add to https://github.com/orgs/torchgeo/people
 - [ ] Add to https://huggingface.co/torchgeo
 - [ ] Add to https://zenodo.org/communities/torchgeo
 - [ ] Add to https://torchgeo.slack.com
