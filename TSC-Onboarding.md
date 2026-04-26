@@ -6,6 +6,6 @@
 - [ ] Add to https://github.com/orgs/torchgeo/people
 - [ ] Add to https://huggingface.co/organizations/torchgeo/settings/members
 - [ ] Add to https://zenodo.org/communities/torchgeo
-- [ ] Add to https://torchgeo.slack.com
+- [ ] Add to https://torchgeo.slack.com/admin
 - [ ] Add to calendar invite
 - [ ] Share edit access to TSC meeting notes
